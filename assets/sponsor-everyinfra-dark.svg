@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="64" viewBox="0 0 240 64" fill="none">
+  <rect width="240" height="64" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect x="16" y="14" width="36" height="36" rx="9" fill="#10B981"/>
+  <path d="M26 24H42M26 32H39M26 40H42" stroke="#0F172A" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="64" y="34" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3">EveryInfra</text>
+  <text x="64" y="50" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">126+ Cloud Data APIs</text>
+</svg>

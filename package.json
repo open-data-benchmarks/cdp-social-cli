@@ -1,0 +1,70 @@
+{
+  "name": "cdp-social-cli",
+  "version": "0.1.0",
+  "description": "100% free, zero-API-key CLI that extracts structured JSON, JSONL, and Markdown from Xiaohongshu, Douyin, Bilibili, X, Zhihu, and Reddit via your local Chrome CDP session — with built-in SQLite dedup cache and Claude Code / Cursor SKILL.md.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/open-data-benchmarks/cdp-social-cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-data-benchmarks/cdp-social-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/open-data-benchmarks/cdp-social-cli/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "cdp-social": "dist/cli.js",
+    "csocial": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist/",
+    "SKILL.md",
+    "skills/",
+    "assets/",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "cdp",
+    "chrome-devtools-protocol",
+    "cli",
+    "local-browser",
+    "ai-agent",
+    "claude-code",
+    "cursor",
+    "codex",
+    "sqlite",
+    "jsonl",
+    "markdown",
+    "xiaohongshu",
+    "rednote",
+    "douyin",
+    "bilibili",
+    "zhihu",
+    "twitter",
+    "reddit",
+    "agent-skill",
+    "zero-api-key"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"const fs=require('fs'); fs.chmodSync('dist/cli.js', 0o755);\"",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "npm run build && node --test tests/cdp-social.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
