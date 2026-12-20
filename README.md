@@ -38,7 +38,7 @@
 - **6 Built-In Social Adapters**: **Xiaohongshu (小红书)**, **Douyin (抖音)**, **Bilibili (B站)**, **X / Twitter**, **Zhihu (知乎)**, and **Reddit**.
 - **Built-In SQLite Deduplication Cache**: automatically stores & deduplicates extracted posts in `~/.cdp-social-cli/cache.sqlite` (via Node built-in `node:sqlite`, with zero-dep JSON fallback on Node 18/20) so repeat queries return in milliseconds.
 - **Agent-Native Output Formats**: switch effortlessly between `--format json`, `--jsonl` (for `jq` / streaming pipelines), `--md` (drop straight into Notion / Obsidian / LLM prompts), and `--fields title,author,url` to save context tokens.
-- **Ready for AI Coding Agents**: ships [`SKILL.md`](./SKILL.md) for **Claude Code, Cursor, Codex, and OpenClaw**.
+- **Ready for AI Coding Agents**: ships [`skills/` (6 skills)](./skills/cdp-social-cli/SKILL.md) for **Claude Code, Cursor, Codex, and OpenClaw**.
 
 ---
 

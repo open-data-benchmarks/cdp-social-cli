@@ -73,7 +73,6 @@ export function parseArgs(argv: string[]): ParsedCliArgs {
 function getSkillPath(): string {
   const here = path.dirname(fileURLToPath(import.meta.url));
   const cands = [
-    path.resolve(here, "../SKILL.md"),
     path.resolve(here, "../skills/cdp-social-cli/SKILL.md"),
   ];
   return cands.find((p) => fs.existsSync(p)) || cands[0];
