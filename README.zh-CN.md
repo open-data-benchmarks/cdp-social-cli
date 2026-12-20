@@ -36,7 +36,7 @@
 - **100% 免费、零 API Key、零重依赖**：基于原生 Chrome DevTools Protocol（CDP）直连本机 Chrome，不需要下载几百 MB 浏览器二进制，不强制绑定任何云服务。
 - **开箱支持 6 大社媒平台**：小红书（`xhs`）、抖音（`douyin`）、B站（`bilibili`）、X / Twitter（`x`）、知乎（`zhihu`）、Reddit（`reddit`）。
 - **内置本地 SQLite 自动去重缓存**：结果自动按 `(platform, item_key)` 去重写入 `~/.cdp-social-cli/cache.sqlite`（Node `>=22.5` 直走内置 `node:sqlite`，Node 18/20 自动降级零依赖 JSON 缓存），支持 `--ttl`、`--no-cache`、`cache stats / export / clear`。
-- **AI Agent 友好格式**：原生支持 `--format json`、`--jsonl`、`--md`（Markdown 清单）与 `--fields title,author,url` 裁剪字段省 Token，并内置 [`SKILL.md`](./SKILL.md) 供 Claude Code / Cursor / Codex / OpenClaw 一行加载。
+- **AI Agent 友好格式**：原生支持 `--format json`、`--jsonl`、`--md`（Markdown 清单）与 `--fields title,author,url` 裁剪字段省 Token，并内置 [`skills/` (6 项技能)](./skills/cdp-social-cli/SKILL.md) 供 Claude Code / Cursor / Codex / OpenClaw 一行加载。
 
 ---
 
