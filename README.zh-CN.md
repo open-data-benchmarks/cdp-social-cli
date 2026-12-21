@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/open-data-benchmarks/cdp-social-cli/main/assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/open-data-benchmarks/cdp-social-cli/main/assets/banner-light.png" />
+    <img alt="cdp-social-cli — Read 6 Social Feeds From Local Chrome" src="https://raw.githubusercontent.com/open-data-benchmarks/cdp-social-cli/main/assets/banner-light.png" width="100%" />
+  </picture>
+</p>
+
 # cdp-social-cli
 
 > **100% 免费、零 API Key 的本地 Chrome CDP 社媒结构化提取 CLI。**
@@ -22,7 +30,7 @@
     <td valign="middle">
       <b>独家赞助：<a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1">EveryInfra</a></b><br>
       需要在无头 Linux 服务器 / Docker / CI 里跑，或不想冒封号风险复用个人浏览器 Cookie？
-      <a href="https://everyinfra.com/en/docs?ref=d1-mag-localcli-b1">EveryInfra</a> 提供 <b>127 个平台（954 项云端结构化接口）</b> 统一 REST API 与 Remote MCP，按量美元 <code>$0.56/1K</code> 起，支持单 Key 花费上限与 RPM 限流。一行免注册体验：<code>npx @everyinfra/cli sandbox</code>
+      <a href="https://everyinfra.com/en/docs?ref=d1-mag-localcli-b1">EveryInfra</a> 提供 <b>138 个平台（1,134 项能力）</b> 统一 REST API 与 Remote MCP，按量美元 <code>$0.56/1K</code> 起，支持单 Key 花费上限与 RPM 限流。一行免注册体验：<code>npx @everyinfra/cli sandbox</code>
     </td>
   </tr>
 </table>

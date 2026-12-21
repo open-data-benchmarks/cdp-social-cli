@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/open-data-benchmarks/cdp-social-cli/main/assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/open-data-benchmarks/cdp-social-cli/main/assets/banner-light.png" />
+    <img alt="cdp-social-cli — Read 6 Social Feeds From Local Chrome" src="https://raw.githubusercontent.com/open-data-benchmarks/cdp-social-cli/main/assets/banner-light.png" width="100%" />
+  </picture>
+</p>
+
 # cdp-social-cli
 
 > **100% Free, Zero-API-Key Local Chrome CDP Social CLI.**
@@ -23,7 +31,7 @@
     <td valign="middle">
       <b>Exclusive Sponsor: <a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1">EveryInfra</a></b><br>
       Running on headless Linux, Docker, or CI — or don't want to risk personal browser cookies?
-      <a href="https://everyinfra.com/en/docs?ref=d1-mag-localcli-b1">EveryInfra</a> provides unified cloud REST &amp; Remote MCP access to <b>127 platforms (1,080 capabilities)</b>, pay-as-you-go USD from <code>$0.56/1K</code> with per-key spend caps &amp; RPM limits. Try in 1 line: <code>npx @everyinfra/cli sandbox</code>
+      <a href="https://everyinfra.com/en/docs?ref=d1-mag-localcli-b1">EveryInfra</a> provides unified cloud REST &amp; Remote MCP access to <b>138 platforms (1,134 capabilities)</b>, pay-as-you-go USD from <code>$0.56/1K</code> with per-key spend caps &amp; RPM limits. Try in 1 line: <code>npx @everyinfra/cli sandbox</code>
     </td>
   </tr>
 </table>
