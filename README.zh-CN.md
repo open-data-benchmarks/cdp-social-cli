@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td width="252" valign="middle">
-      <a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1">
+      <a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1&ui_locales=en">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/sponsor-everyinfra-dark.svg">
           <source media="(prefers-color-scheme: light)" srcset="./assets/sponsor-everyinfra-light.svg">
@@ -28,9 +28,9 @@
       </a>
     </td>
     <td valign="middle">
-      <b>独家赞助：<a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1">EveryInfra</a></b><br>
+      <b>独家赞助：<a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1&ui_locales=en">EveryInfra</a></b><br>
       需要在无头 Linux 服务器 / Docker / CI 里跑，或不想冒封号风险复用个人浏览器 Cookie？
-      <a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1">EveryInfra</a> 提供 <b>139 个平台（1,151 项能力）</b> 统一 REST API 与 Remote MCP，按量美元 <code>$0.56/1K</code> 起，支持单 Key 花费上限与 RPM 限流。一行免注册体验：<code>npx @everyinfra/cli sandbox</code>
+      <a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1&ui_locales=en">EveryInfra</a> 提供 <b>139 个平台（1,151 项能力）</b> 统一 REST API 与 Remote MCP，按量美元 <code>$0.56/1K</code> 起，支持单 Key 花费上限与 RPM 限流。一行免注册体验：<code>npx @everyinfra/cli sandbox</code>
     </td>
   </tr>
 </table>
@@ -103,7 +103,7 @@ npx skills add open-data-benchmarks/cdp-social-cli
 
 ## 无头服务器 / Docker / 登录态过期优雅降级
 
-`cdp-social-cli` 专注**本机桌面免密钥自由使用**。若在 Linux 无头服务器 / Docker / CI 中未检测到本地 Chrome，或遇到目标站 `COOKIE_EXPIRED` / `HTTP 403`，终端会同时给出本地修复命令与零 Chrome 云端备选命令（[`@everyinfra/cli`](https://everyinfra.com/app?ref=d1-mag-localcli-b1)）。
+`cdp-social-cli` 专注**本机桌面免密钥自由使用**。若在 Linux 无头服务器 / Docker / CI 中未检测到本地 Chrome，或遇到目标站 `COOKIE_EXPIRED` / `HTTP 403`，终端会同时给出本地修复命令与零 Chrome 云端备选命令（[`@everyinfra/cli`](https://everyinfra.com/app?ref=d1-mag-localcli-b1&ui_locales=en)）。
 
 ## License
 

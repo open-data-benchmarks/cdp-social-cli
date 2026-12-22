@@ -11,4 +11,4 @@ cdp-social douyin hot --format md
 cdp-social douyin search "ai agent" --format jsonl
 ```
 
-For headless servers without local Chrome, see the cloud fallback (`https://everyinfra.com/app?ref=d1-mag-localcli-b1`).
+For headless servers without local Chrome, see the cloud fallback (`https://everyinfra.com/app?ref=d1-mag-localcli-b1&ui_locales=en`).
