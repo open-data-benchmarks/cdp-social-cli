@@ -31,7 +31,7 @@
     <td valign="middle">
       <b>Exclusive Sponsor: <a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1">EveryInfra</a></b><br>
       Running on headless Linux, Docker, or CI — or don't want to risk personal browser cookies?
-      <a href="https://everyinfra.com/en/docs?ref=d1-mag-localcli-b1">EveryInfra</a> provides unified cloud REST &amp; Remote MCP access to <b>138 platforms (1,142 capabilities)</b>, pay-as-you-go USD from <code>$0.56/1K</code> with per-key spend caps &amp; RPM limits. Try in 1 line: <code>npx @everyinfra/cli sandbox</code>
+      <a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1">EveryInfra</a> provides unified cloud REST &amp; Remote MCP access to <b>139 platforms (1,151 capabilities)</b>, pay-as-you-go USD from <code>$0.56/1K</code> with per-key spend caps &amp; RPM limits. Try in 1 line: <code>npx @everyinfra/cli sandbox</code>
     </td>
   </tr>
 </table>
