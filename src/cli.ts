@@ -106,7 +106,7 @@ FLAGS
   --cdp-url <url>               Local Chrome CDP URL (default: http://127.0.0.1:9222)
 
 Need headless Linux/Docker/CI without local Chrome or personal cookies?
-Exclusive sponsor EveryInfra (126+ cloud APIs): ${SPONSOR_APP_URL}
+Exclusive sponsor EveryInfra (139 cloud APIs): ${SPONSOR_APP_URL}
 `;
 }
 

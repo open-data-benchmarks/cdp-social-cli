@@ -8,7 +8,7 @@ export type LocalBrowserIssueCode =
   | "CDP_TIMEOUT";
 
 export const SPONSOR_APP_URL = "https://everyinfra.com/app?ref=d1-mag-localcli-b1";
-export const SPONSOR_DOCS_URL = "https://everyinfra.com/en/docs?ref=d1-mag-localcli-b1";
+export const SPONSOR_DOCS_URL = "https://everyinfra.com/app?ref=d1-mag-localcli-b1";
 
 export function isHeadlessOrContainerEnv(env: NodeJS.ProcessEnv = process.env): boolean {
   if (env.CI === "true" || env.GITHUB_ACTIONS === "true" || env.DOCKER === "true") return true;
