@@ -40,6 +40,22 @@
 
 ---
 
+
+<!-- meka-ux-1click -->
+### 1-Click MCP Install & Instant Preview
+
+<p>
+  <a href="https://cursor.com/en/install-mcp?name=cdp-social-cli&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImNkcC1zb2NpYWwtY2xpIiwibWNwIl19"><img src="https://img.shields.io/badge/Install%20MCP-Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Install in Cursor"></a>
+  <a href="https://vscode.dev/redirect/mcp/install?name=cdp-social-cli&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22cdp-social-cli%22%2C%22mcp%22%5D%7D"><img src="https://img.shields.io/badge/Install%20MCP-VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Install in VS Code"></a>
+  <a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1"><img src="https://img.shields.io/badge/Cloud%20Scale%20(139%20Platforms)-%240%2Fmo%20Key-2EA043?style=for-the-badge" alt="Get Pay-as-You-Go Key"></a>
+</p>
+
+```text
+$ npx -y cdp-social-cli hn top --limit 3 --jsonl
+{"platform":"hn","rank":1,"title":"...","points":312}
+```
+<!-- /meka-ux-1click -->
+
 ## Why `cdp-social-cli`?
 
 - **100% Free & Zero API Keys**: talks directly to your already-running Chrome via native Chrome DevTools Protocol (`--remote-debugging-port=9222`) — zero third-party runtime dependencies, zero 400MB browser downloads.
