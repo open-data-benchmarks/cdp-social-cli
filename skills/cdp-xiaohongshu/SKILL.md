@@ -11,4 +11,4 @@ cdp-social xhs search "camping gear" --format jsonl
 cdp-social xhs note "https://www.xiaohongshu.com/explore/..." --format md
 ```
 
-On headless Linux/Docker/CI where local Chrome is unavailable, see the cloud fallback (`https://everyinfra.com/app?ref=d1-mag-localcli-b1`).
+On headless Linux/Docker/CI where local Chrome is unavailable, see the cloud fallback (`https://everyinfra.com/app?ref=d1-mag-localcli-b1&ui_locales=en`).
