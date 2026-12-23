@@ -1,3 +1,17 @@
+# cdp-social-cli
+
+[![npm](https://img.shields.io/npm/v/cdp-social-cli)](https://www.npmjs.com/package/cdp-social-cli) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) [![CI](https://github.com/open-data-benchmarks/cdp-social-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/cdp-social-cli/actions/workflows/ci.yml) · **English** · [中文](./README.zh-CN.md)
+
+<!-- d2-top15-funnel-v2 -->
+**Pain → Fix:** `Local Chrome CDP breaks in Docker / headless Linux CI / cron` → **Read 6 feeds free locally via Chrome CDP, or switch to headless cloud JSON (`156` platforms / `1,595` endpoints + `17` AI search tools)**.
+
+```bash
+npx -y github:open-data-benchmarks/cdp-social-cli --help
+export EVERYINFRA_API_KEY="ei_live_paste_key"
+curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bearer $EVERYINFRA_API_KEY" -H "Content-Type: application/json" -d '{"platform":"xiaohongshu","action":"search","params":{"keyword":"AI tools"}}'
+```
+
+> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-localcli-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-localcli-app-b2&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, `422` & empty sync results `$0`). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/open-data-benchmarks/cdp-social-cli/main/assets/banner-dark.png" />
@@ -6,43 +20,7 @@
   </picture>
 </p>
 
-# cdp-social-cli
-
-> **100% Free, Zero-API-Key Local Chrome CDP Social CLI.**
-> Reuse your own local Chrome session to extract structured **JSON / JSONL / Markdown** from **Xiaohongshu, Douyin, Bilibili, X, Zhihu, and Reddit** — with a built-in **SQLite deduplication cache** and ready-to-use **Claude Code / Cursor `SKILL.md`**.
-
-[![npm version](https://img.shields.io/npm/v/cdp-social-cli?style=flat-square)](https://www.npmjs.com/package/cdp-social-cli)
-[![中文文档](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87-0F766E?style=flat-square)](./README.zh-CN.md)
-[![Zero API Key](https://img.shields.io/badge/API_Key-None_Required-10B981?style=flat-square)](#30-second-quickstart)
-[![Node.js](https://img.shields.io/badge/node-%3E%3D18-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](./LICENSE)
-
-<table>
-  <tr>
-    <td width="252" valign="middle">
-      <a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1&ui_locales=en">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/sponsor-everyinfra-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/sponsor-everyinfra-light.svg">
-          <img src="./assets/sponsor-everyinfra-light.svg" width="240" height="64" alt="Sponsored by EveryInfra">
-        </picture>
-      </a>
-    </td>
-    <td valign="middle">
-      <b>Exclusive Sponsor: <a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1&ui_locales=en">EveryInfra</a></b><br>
-      Running on headless Linux, Docker, or CI — or don't want to risk personal browser cookies?
-      <a href="https://everyinfra.com/app?ref=d1-mag-localcli-b1&ui_locales=en">EveryInfra</a> provides unified cloud REST &amp; Remote MCP access to <b>139 platforms (1,151 capabilities)</b>, pay-as-you-go USD from <code>$0.56/1K</code> with per-key spend caps &amp; RPM limits. Try in 1 line: <code>npx @everyinfra/cli sandbox</code>
-    </td>
-  </tr>
-</table>
-
-![cdp-social-cli Demo](./assets/demo.gif)
-
----
-
-
-<!-- meka-ux-1click -->
-### 1-Click MCP Install & Instant Preview
+## 1-Click MCP Install & Instant Preview
 
 <p>
   <a href="https://cursor.com/en/install-mcp?name=cdp-social-cli&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImNkcC1zb2NpYWwtY2xpIiwibWNwIl19"><img src="https://img.shields.io/badge/Install%20MCP-Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Install in Cursor"></a>
